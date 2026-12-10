@@ -2,7 +2,7 @@
 Contributors: pulpcovers
 Tags: rss, feed, modified posts, updated posts, syndication
 Requires at least: 6.2
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 1.3.1
 License: GPLv2 or later
