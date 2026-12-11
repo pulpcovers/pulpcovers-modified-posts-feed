@@ -131,6 +131,9 @@ The plugin is optimized for performance:
 
 ## Changelog
 
+### 1.3.2
+- Updated WordPress tested-up-to version to 7.2
+
 ### 1.3
 - Added activation hook for automatic rewrite flush
 - Cache now clears automatically when any feed setting changes

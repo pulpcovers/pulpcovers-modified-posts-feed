@@ -4,7 +4,7 @@ Tags: rss, feed, modified posts, updated posts, syndication
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.3.1
+Stable tag: 1.3.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -68,6 +68,9 @@ the feed cache, and the database index are automatically removed.
 Rewrite rules are also flushed.
 
 == Changelog ==
+
+= 1.3.2 =
+* Updated WordPress tested-up-to version to 7.2
 
 = 1.3 =
 * Added activation hook for automatic rewrite flush
